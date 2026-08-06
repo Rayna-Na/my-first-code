@@ -1,0 +1,29 @@
+body {
+    font-family: "Albertsthal Typewriter", bold, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 100px;
+    text-align: center;
+    font-size: 16px;
+}  
+
+h1 {
+    color: #fd0cc1;
+    text-align:center;
+}
+
+h2 {
+    color: #faf8f8;
+    text-align:center;
+}
+
+a {
+    color: #d42b2b;
+} 
+
+ul {
+    list-style-position: center;
+    width: 250px;
+    margin: 0 auto;
+    text-align: left;
+}
